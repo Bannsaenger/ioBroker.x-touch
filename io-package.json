@@ -138,6 +138,7 @@
     "readme": "https://github.com/Bannsaenger/ioBroker.x-touch/blob/master/README.md",
     "loglevel": "info",
     "mode": "daemon",
+    "declareUsedResources": true,
     "type": "hardware",
     "tier": 3,
     "compact": true,
