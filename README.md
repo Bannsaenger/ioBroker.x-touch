@@ -28,6 +28,9 @@ There a two acepted commands:
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
+### **WORK IN PROGRESS**
+* (Bannsaenger) updated tsconfig node22 dependency
+
 ### 0.9.2 (2026-12-05)
 * (Bannsaenger) fixed preserve names while database creation
 * (Bannsaenger) updated dependencies and issues from repository checker
