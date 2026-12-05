@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "x-touch",
-    "version": "0.9.2",
+    "version": "0.9.3",
     "news": {
+      "0.9.3": {
+        "en": "updated tsconfig node22 dependency",
+        "de": "TSCONFIG-Node22-Abhängigkeit geändert",
+        "ru": "обновленная зависимость tsconfig node22",
+        "pt": "nova dependência tsconfig node22",
+        "nl": "bijgewerkte afhankelijkheid van tsconfig node22",
+        "fr": "dépendance tsconfig node22 mise à jour",
+        "it": "dipendenza tsconfig node22 aggiornata",
+        "es": "actualizó la dependencia del nodo 22 de tsconfig",
+        "pl": "zaktualizowano zależność tsconfig node22",
+        "uk": "оновлена залежність tsconfig node22",
+        "zh-cn": "更新了 tsconfig node22 依赖关系"
+      },
       "0.9.2": {
         "en": "fixed preserve names while database creation\nupdated dependencies and issues from repository checker\nThe used UDP port is reported to js-controller 8, which warns when a port is used twice. Before, js-controller 8 listed it as a TCP port",
         "de": "Fix: Namen bei Datenbankerstellung speichern\nRepository-Checker hat Abhängigkeiten und Probleme aktualisiert\nJS-Controller 8 meldet den UDP-Port, der warnt, wenn er zweimal benutzt wird. Vorher gab JS-Controller 8 ihn als TCP-Port",
@@ -80,19 +93,6 @@
         "pl": "węzeł 22 w skrypcie wdrożenia\nnie wysyłaj aktualizacji, gdy funkcja blokady jest w trybie pustym",
         "uk": "вершина 22 в скрипт розгортання\nне надсилайте оновлення, коли функція блокування знаходиться в порожній режимі",
         "zh-cn": "部署脚本中的节点 22\n当锁定特性处于空白模式时, 不发送更新"
-      },
-      "0.8.0": {
-        "en": "updated dependencies, node 24 compatibility\nrefactored lock feature",
-        "de": "aktualisierte abhängigkeiten, knoten 24 kompatibilität\nrefactored lock feature",
-        "ru": "обновленные зависимости, совместимость с узлом 24\nрефакторированная функция блокировки",
-        "pt": "dependências atualizadas, compatibilidade node 24\nrecurso de bloqueio refactored",
-        "nl": "bijgewerkte afhankelijkheden, node 24 compatibiliteit\nrefactored slot functie",
-        "fr": "dépendances actualisées, compatibilité node 24\nfonction de verrouillage remaniée",
-        "it": "dipendenze aggiornate, nodo 24 compatibilità\nfunzione di blocco refactored",
-        "es": "dependencias actualizadas, compatibilidad con el nodo 24\nfunción de bloqueo refactorizado",
-        "pl": "zaktualizowane zależności, kompatybilność węzła 24\nfunkcja refakturowanej blokady",
-        "uk": "оновлені залежності, сумісність вузла 24\nрефакторований замок функції",
-        "zh-cn": "更新的依附关系,节点 24 兼容性\n重构锁定特性"
       }
     },
     "titleLang": {

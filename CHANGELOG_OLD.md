@@ -1,4 +1,7 @@
 # Older changes
+## 0.8.2 (2025-09-05)
+* (Bannsaenger) updated dependencies and issues from repository checker
+
 ## 0.8.1 (2025-05-21)
 * (Bannsaenger) node 22 in deploy script
 * (Bannsaenger) do not send updates when lock feature is in blank mode

@@ -28,7 +28,7 @@ There a two acepted commands:
     Placeholder for the next version (at the beginning of the line):
     ### **WORK IN PROGRESS**
 -->
-### **WORK IN PROGRESS**
+### 0.9.3 (2026-12-05)
 * (Bannsaenger) updated tsconfig node22 dependency
 
 ### 0.9.2 (2026-12-05)
@@ -50,9 +50,6 @@ There a two acepted commands:
 ### 0.8.3 (2025-10-24)
 * (Bannsaenger) updated dependencies and issues from repository checker
 * (Bannsaenger) migrate to NPM Trusted Publishing
-
-### 0.8.2 (2025-09-05)
-* (Bannsaenger) updated dependencies and issues from repository checker
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
