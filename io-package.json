@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "x-touch",
-    "version": "0.9.1",
+    "version": "0.9.2",
     "news": {
+      "0.9.2": {
+        "en": "fixed preserve names while database creation\nupdated dependencies and issues from repository checker\nThe used UDP port is reported to js-controller 8, which warns when a port is used twice. Before, js-controller 8 listed it as a TCP port",
+        "de": "Fix: Namen bei Datenbankerstellung speichern\nRepository-Checker hat Abhängigkeiten und Probleme aktualisiert\nJS-Controller 8 meldet den UDP-Port, der warnt, wenn er zweimal benutzt wird. Vorher gab JS-Controller 8 ihn als TCP-Port",
+        "ru": "фиксированное сохранение имен при создании базы данных\nобновленные зависимости и проблемы с помощью средства проверки репозитория\nОб используемом порте UDP сообщается в js-controller 8, который предупреждает, если порт используется дважды. Ранее js-controller 8 указывал его как TCP-порт",
+        "pt": "fixou os nomes ao criar o banco de dados\ndependências e problemas atualizados do Repository Checker\nA porta UDP usada é relatada ao js-controller 8, que avisa quando usada duas vezes. Antes, o js-controller 8 a listava como TCP",
+        "nl": "opgelost: namen behouden tijdens het aanmaken van een database\nbijgewerkte afhankelijkheden en problemen van de repository checker\nDe gebruikte UDP-poort wordt gerapporteerd aan js-controller 8, die waarschuwt wanneer een poort twee keer wordt gebruikt. Vroeger vermeldde js-controller 8 het als een TCP-poort",
+        "fr": "noms fixes lors de la création de la base de données\ndépendances et problèmes mis à jour avec Repository Checker\nLe port UDP utilisé est signalé à js-controller 8, qui avertit en cas de double port. Avant, JS-Controller 8 l'indiquait comme port TCP",
+        "it": "fissa i nomi durante la creazione del database\ndipendenze e problemi aggiornati da Repository Checker\nLa porta UDP usata viene segnalata a js-controller 8, che avvisa due volte. Prima, js-controller 8 la indicava come porta TCP",
+        "es": "fijo conservar los nombres al crear bases de datos\nactualizó las dependencias y temas de Repository Checker\nEl puerto UDP utilizado se envía al js-controller 8, que avisa cuando un puerto se usa dos veces. Antes, js-controller 8 lo ponía como puerto TCP",
+        "pl": "poprawiono nazwy zachowań podczas tworzenia bazy danych\nzaktualizowane zależności i problemy z kontrolera repozytorium\nUżywany port UDP jest zgłaszany do js-controller 8, który ostrzega, gdy port jest używany dwukrotnie. Wcześniej js-controller 8 wymienił go jako port TCP",
+        "uk": "виправлено збереження імен під час створення бази даних\nоновлені залежності та проблеми з перевірки сховища\nВикористовуваний порт UDP повідомляється js-контролеру 8, який попереджає, коли порт використовується двічі. Раніше js-контролер 8 перераховував його як порт TCP",
+        "zh-cn": "修复了创建数据库时保留名称的问题\n更新了仓库检查器中的依赖关系和问题\n使用的 UDP 端口会报告给 js-controller 8，当一个端口被使用两次时，它会发出警告。以前，js-controller 8 将其列为 TCP 端口"
+      },
       "0.9.1": {
         "en": "updated dependencies and issues from repository checker",
         "de": "Aktualisierte Abhängigkeiten und Probleme aus dem Repository-Checker",
@@ -80,19 +93,6 @@
         "pl": "zaktualizowane zależności, kompatybilność węzła 24\nfunkcja refakturowanej blokady",
         "uk": "оновлені залежності, сумісність вузла 24\nрефакторований замок функції",
         "zh-cn": "更新的依附关系,节点 24 兼容性\n重构锁定特性"
-      },
-      "0.7.1": {
-        "en": "updated admin dependency",
-        "de": "aktualisierte adminabhängigkeit",
-        "ru": "обновленная зависимость администратора",
-        "pt": "dependência de administrador atualizada",
-        "nl": "bijgewerkte admin afhankelijkheid",
-        "fr": "mise à jour de la dépendance de l'administration",
-        "it": "dipendenza da amministratore aggiornata",
-        "es": "dependencia de administración actualizada",
-        "pl": "zaktualizowana zależność administratora",
-        "uk": "оновлена залежність адміністратора",
-        "zh-cn": "更新管理员依赖性"
       }
     },
     "titleLang": {
