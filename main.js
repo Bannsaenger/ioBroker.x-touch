@@ -2223,29 +2223,71 @@ class XTouch extends utils.Adapter {
      * @param {object} obj object whith values that are written to the database
      * @param {Array} preserve array with attribute names to preserve existing values
      */
-    async extendObjectPreserveAsync(id, obj, preserve = ['name']) {
+    async extendObjectPreserveAsync(id, obj, preserve = ['common.name']) {
         try {
             const existingObj = await this.getObjectAsync(id);
-            let locObj = obj;
 
             if (existingObj) {
                 for (const preserveAttrib of preserve) {
-                    this.log.debug(
-                        `preserve attribute: ${preserveAttrib}, existing value: ${existingObj[preserveAttrib]}`,
-                    );
-                    // eslint-disable-next-line no-prototype-builtins
-                    if (existingObj.hasOwnProperty(preserveAttrib) && locObj.hasOwnProperty(preserveAttrib)) {
-                        this.log.debug(
-                            `preserve attribute: ${preserveAttrib}. Preserve value: ${existingObj[preserveAttrib]}`,
-                        );
-                        locObj.preserveAttrib = existingObj[preserveAttrib];
-                    }
+                    this.extendObject(id, this.preserveAttribute(obj, existingObj, preserveAttrib));
                 }
             }
-            this.extendObject(id, locObj);
         } catch (err) {
             this.errorHandler(err, 'extendObjectPreserveAsync');
         }
+    }
+
+    /**
+     * preserve the attributes given by preserve. Can be a dot-separated string e.g. common.name
+     *
+     * @param {object} objNew object whith values that are written to the database
+     * @param {object} objBase existing object from database
+     * @param {string} preserve attribute name to preserve existing values from objBase
+     * @returns {object} the object with the preserverd variable
+     */
+    preserveAttribute(objNew, objBase, preserve) {
+        try {
+            let indexOfDot = preserve.indexOf('.');
+            let attrib = preserve.substring(0, indexOfDot);
+            let attribRemain = preserve.substring(indexOfDot + 1);
+
+            this.log.silly(`attrib: ${attrib}, remain: ${attribRemain}`);
+
+            if (attrib) {
+                // if attrib is not empty there is also a remaining part
+                // so look whether attrib is a object and existent in both variables
+                // and then continue searching
+                let tmpBaseObj = objBase[attrib];
+                let tmpNewObj = objNew[attrib];
+                if (
+                    typeof tmpBaseObj === 'object' &&
+                    typeof tmpNewObj === 'object' &&
+                    tmpBaseObj !== null &&
+                    tmpNewObj !== null &&
+                    !Array.isArray(tmpBaseObj) &&
+                    !Array.isArray(tmpNewObj)
+                ) {
+                    // both objects exists
+                    this.log.silly(
+                        `Nested object <${attrib}> is an object in both new and base variables. Go to next iteration.`,
+                    );
+                    objNew[attrib] = this.preserveAttribute(tmpNewObj, tmpBaseObj, attribRemain);
+                } else {
+                    this.log.silly(`Nested object <${attrib}> is NO object in one new or base variable. Breaking off.`);
+                }
+            } else {
+                // look for the attribute to preserve
+                // at this point the value in attribRemain is the attribute to look after
+                if (objBase[attribRemain]) {
+                    // if the desired value is present in the base object
+                    objNew[attribRemain] = objBase[attribRemain];
+                }
+            }
+            return objNew;
+        } catch (err) {
+            this.errorHandler(err, 'extendObjectPreserveAsync');
+        }
+        return objNew; // if sometung went wrong
     }
     /* #endregion */
 
