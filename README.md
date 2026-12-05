@@ -31,6 +31,7 @@ There a two acepted commands:
 ### **WORK IN PROGRESS**
 * (Bannsaenger) fixed preserve names while database creation
 * (Bannsaenger) updated dependencies and issues from repository checker
+* (@GermanBluefox) The used UDP port is reported to js-controller 8, which warns when a port is used twice. Before, js-controller 8 listed it as a TCP port
 
 ### 0.9.1 (2026-08-22)
 * (Bannsaenger) updated dependencies and issues from repository checker

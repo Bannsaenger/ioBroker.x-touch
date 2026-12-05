@@ -19,6 +19,7 @@ const utils = require('@iobroker/adapter-core');
 // Load your modules here, e.g.:
 const fs = require('node:fs');
 const udp = require('node:dgram');
+const { registerUsedResource } = require('./lib/usedResources');
 
 // const { debug } = require('node:console');
 
@@ -326,6 +327,11 @@ class XTouch extends utils.Adapter {
 
         // Set the connection indicator after server goes for listening
         this.setState('info.connection', true, true);
+        registerUsedResource(
+            this,
+            'udpPort',
+            this.config.bind ? { port: addr.port, bind: this.config.bind } : { port: addr.port },
+        ).catch(() => {});
     }
 
     /**
